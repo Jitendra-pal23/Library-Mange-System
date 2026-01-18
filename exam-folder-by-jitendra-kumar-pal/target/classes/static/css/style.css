@@ -1,0 +1,188 @@
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f4f6f9, #eaeef3);
+    margin: 0;
+    padding: 30px;
+}
+
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+
+h1, h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+}
+
+
+.add-section,
+.add-card {
+    max-width: 520px;
+    margin: 35px auto;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 10px;
+    border-left: 6px solid #3498db;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+
+.product-form {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #34495e;
+}
+
+
+input[type="text"],
+input[type="number"],
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52,152,219,0.15);
+    outline: none;
+}
+
+
+.btn-save {
+    width: 100%;
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.btn-save:hover {
+    background: linear-gradient(135deg, #27ae60, #219150);
+}
+
+
+.btn-back {
+    display: block;
+    margin-top: 18px;
+    text-align: center;
+    background: #95a5a6;
+    color: white;
+    padding: 9px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-back:hover {
+    background: #7f8c8d;
+}
+
+/* ===== Table Styling ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #2c3e50;
+    color: #ffffff;
+    padding: 14px;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+    color: #333;
+}
+
+tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+tr:hover {
+    background: #eef3ff;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    padding: 7px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+}
+
+/* Delete Button */
+.btn-delete {
+    background: #e74c3c;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #c0392b;
+}
+
+/* Add Button */
+.btn-add {
+    margin-bottom: 15px;
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+}
+
+.btn-add:hover {
+    background: linear-gradient(135deg, #2980b9, #2471a3);
+}
+
+
+img {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+
+.preview-img {
+    width: 80px;
+    height: 80px;
+    margin-top: 6px;
+}

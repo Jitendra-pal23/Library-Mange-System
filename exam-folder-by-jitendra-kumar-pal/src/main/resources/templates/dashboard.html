@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Product Dashboard</h1>
+
+    <a href="/add" class="btn btn-add">+ Add Product</a>
+
+    <table>
+        <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Action</th>
+        </tr>
+
+        <tr th:each="p : ${products}">
+            <td>
+                <img th:src="@{/images/{img}(img=${p.imageName})}">
+            </td>
+            <td th:text="${p.name}"></td>
+            <td>₹ <span th:text="${p.price}"></span></td>
+            <td>
+                <a th:href="@{/delete/{id}(id=${p.id})}" class="btn btn-delete">Delete</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
